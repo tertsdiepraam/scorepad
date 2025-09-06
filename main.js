@@ -226,6 +226,7 @@ function rebuildTable() {
 
 function fullReset() {
   let s = pushScores();
+  s.splice(0);
   s.push({
     name: "Player 1",
     scores: [0],
